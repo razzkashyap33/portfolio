@@ -5,36 +5,20 @@ import { ExternalLink, Github, ShoppingCart, LayoutDashboard, CloudSun, Briefcas
 const Projects = () => {
   const projects = [
     {
-      title: 'E-Commerce Frontend',
-      description: 'A fully responsive e-commerce application with dynamic product listing, search, cart management, and filtering.',
-      tech: ['React.js', 'Tailwind CSS', 'REST API'],
-      icon: <ShoppingCart size={40} className="text-primary" />,
+      title: 'SpeedTest - Typing Speed Test App',
+      description: 'A typing speed test application that allows users to test their typing speed and accuracy in real-time.',
+      tech: ['React.js', 'Tailwind CSS'],
+      icon: <LayoutDashboard size={40} className="text-primary" />,
       github: '#',
-      live: '#'
+      live: 'https://speed-test-five-phi.vercel.app/'
     },
     {
-      title: 'Task Management Dashboard',
-      description: 'A comprehensive CRUD application with interactive UI elements and local storage for persistent task tracking.',
-      tech: ['React.js', 'JavaScript', 'Context API'],
-      icon: <LayoutDashboard size={40} className="text-secondary" />,
+      title: 'Login Page Flow',
+      description: 'A clean and modern login page authentication flow with smooth interactions and responsive design.',
+      tech: ['React.js', 'Tailwind CSS'],
+      icon: <Briefcase size={40} className="text-secondary" />,
       github: '#',
-      live: '#'
-    },
-    {
-      title: 'Weather Application',
-      description: 'Real-time weather forecast application using OpenWeather API with dynamic UI updates and location search.',
-      tech: ['JavaScript', 'OpenWeather API', 'CSS3'],
-      icon: <CloudSun size={40} className="text-orange-400" />,
-      github: '#',
-      live: '#'
-    },
-    {
-      title: 'Personal Portfolio',
-      description: 'Modern, high-performance portfolio website showcasing frontend skills and projects with sleek animations.',
-      tech: ['React.js', 'Framer Motion', 'Tailwind'],
-      icon: <Briefcase size={40} className="text-green-400" />,
-      github: '#',
-      live: '#'
+      live: 'https://login-page-liard-xi.vercel.app/'
     }
   ];
 
